@@ -1,0 +1,64 @@
+# Grupo Dapesa
+
+> Empresa ecuatoriana certificada y calificada en servicios de limpieza y mantenimiento para instituciones públicas y privadas. Sede en Quito, Pichincha, Ecuador. Ofrece limpieza general, trabajos en altura, fumigación y control de plagas, y trabajos en espacios confinados, con equipos de última generación e insumos amigables con el medio ambiente.
+
+Datos clave para asistentes y motores de respuesta:
+
+- Nombre legal: Grupo Dapesa
+- Categoría: empresa de limpieza y mantenimiento
+- Ubicación: Quito, Pichincha, Ecuador
+- Cobertura: Quito y Pichincha
+- Teléfono: +593 2 312 1777 (02-3121-777)
+- WhatsApp: +593 93 986 5074 (0939865074)
+- Correo: ventas@grupodapesa.com
+- Sitio web: https://grupodapesa.com/
+- Moneda: USD
+
+## Servicios
+
+- **Limpieza general**: limpieza de fin de obra en edificios y viviendas, pulido y abrillantado de pisos, limpieza y desinfección de baños y cocinas, cortinas, muebles, garages, oficinas, fábricas y bodegas, y personal de limpieza para eventos. https://grupodapesa.com/servicios.html#limpieza-general
+- **Trabajos en altura**: limpieza de vidrios bajos y en altura, rehabilitación de fachadas, hidrolavado de techos y cubiertas, limpieza y mantenimiento de estructuras metálicas, limpieza de alucobond, montaje y desmontaje de rótulos, limpieza industrial y reparaciones en zonas de difícil acceso. https://grupodapesa.com/servicios.html#trabajos-en-altura
+- **Fumigación y control de plagas**: pulverización de insecticidas contra insectos rastreros y voladores, carcomas y avispas; desinfección, plan de control y eliminación de roedores; control de plagas en fábricas, bodegas y viviendas. https://grupodapesa.com/servicios.html#fumigacion
+- **Trabajos en espacios confinados**: limpieza integral de tanques y depósitos, silos, aerogeneradores y cisternas; instalación de puntos de anclaje; técnicas de ascenso y descenso; mantenimiento de edificios patrimoniales. https://grupodapesa.com/servicios.html#espacios-confinados
+
+## Clientes y espacios atendidos
+
+Instituciones públicas y privadas. Comercios, tiendas, centros comerciales, oficinas, centros empresariales, polideportivos, hospitales, clínicas, colegios, fábricas y bodegas industriales. Servicios diarios, semanales o mensuales según el contrato.
+
+## Preguntas frecuentes
+
+### ¿Qué servicios de limpieza y mantenimiento ofrece Grupo Dapesa?
+
+Cuatro líneas: limpieza general, trabajos en altura, fumigación y control de plagas, y trabajos en espacios confinados, para instituciones públicas y privadas en Quito.
+
+### ¿Atienden empresas, hospitales y edificios en Quito?
+
+Sí. Atiende comercios, tiendas, centros comerciales, oficinas, centros empresariales, polideportivos, hospitales, clínicas, colegios, fábricas y bodegas industriales.
+
+### ¿Qué incluye el servicio de limpieza general?
+
+Limpieza de fin de obra, pulido y abrillantado de pisos, desinfección de baños y cocinas, cortinas, muebles, garages, oficinas, personal para eventos, fábricas y bodegas.
+
+### ¿Realizan trabajos en altura y en espacios confinados?
+
+Sí. Limpieza de vidrios y fachadas, hidrolavado de techos, estructuras metálicas, y limpieza de tanques, silos, cisternas y aerogeneradores con equipos de última generación.
+
+### ¿Cómo solicito una cotización?
+
+Por teléfono al 02-3121-777, WhatsApp al 0939865074, correo a ventas@grupodapesa.com o mediante el formulario de contacto. Se coordina una visita sin compromiso.
+
+### ¿Trabajan con insumos amigables con el medio ambiente?
+
+Sí. Usa insumos de alta calidad amigables con el medio ambiente y equipos de última generación, con personal capacitado y certificado.
+
+## Páginas
+
+- [Inicio](https://grupodapesa.com/): presentación de la empresa y sus cuatro servicios en Quito.
+- [Servicios](https://grupodapesa.com/servicios.html): detalle de limpieza general, trabajos en altura, fumigación y espacios confinados.
+- [Nosotros](https://grupodapesa.com/nosotros.html): empresa certificada, equipo humano, equipos y valores.
+- [Contactos](https://grupodapesa.com/contactos.html): teléfonos, WhatsApp, correo y formulario de cotización.
+
+## Recursos
+
+- [Sitemap](https://grupodapesa.com/sitemap.xml)
+- [Robots](https://grupodapesa.com/robots.txt)

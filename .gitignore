@@ -1,0 +1,11 @@
+# Dependencias locales de herramientas (Git portable, capturas, perfiles)
+.tools/
+
+# Artefactos de empaquetado
+Grupo-Dapesa-Web.zip
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

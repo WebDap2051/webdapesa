@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://grupodapesa.com/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/limpieza-profesional-quito.jpg</image:loc>
+      <image:title>Limpieza profesional en Quito — Grupo Dapesa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/limpieza-general-quito.jpg</image:loc>
+      <image:title>Limpieza y desinfección de áreas críticas en Quito</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/trabajos-en-altura-quito.jpg</image:loc>
+      <image:title>Trabajos en altura y limpieza de fachadas en Quito</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/fumigacion-quito.jpg</image:loc>
+      <image:title>Fumigación y control de plagas en Quito</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/espacios-confinados-quito.jpg</image:loc>
+      <image:title>Limpieza de espacios confinados y tanques en Quito</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grupodapesa.com/servicios.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/limpieza-general-quito.jpg</image:loc>
+      <image:title>Servicio de limpieza general en Quito</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/trabajos-en-altura-quito.jpg</image:loc>
+      <image:title>Servicio de trabajos en altura en Quito</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/fumigacion-quito.jpg</image:loc>
+      <image:title>Servicio de fumigación y control de plagas en Quito</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/espacios-confinados-quito.jpg</image:loc>
+      <image:title>Servicio de limpieza en espacios confinados en Quito</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grupodapesa.com/nosotros.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/limpieza-general-quito.jpg</image:loc>
+      <image:title>Equipo de limpieza de Grupo Dapesa en Quito</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://grupodapesa.com/contactos.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://grupodapesa.com/assets/img/limpieza-profesional-quito.jpg</image:loc>
+      <image:title>Contacto de Grupo Dapesa para cotizaciones de limpieza</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,17 @@
+# Cloudflare Pages: redirecciones permanentes del sitio anterior (WordPress)
+# Conservan el posicionamiento de las URL ya indexadas.
+
+/servicios-de-limpieza-y-mantenimiento-quito/ /servicios.html 301
+/sobre-dapesa-empresa-de-limpieza-y-mantenimiento/ /nosotros.html 301
+/contactos-empresa-de-limpieza/ /contactos.html 301
+/contactos-empresa-diseno-y-desarrollo-web/ /contactos.html 301
+
+# Feeds y sitemaps del CMS anterior
+/feed/ / 301
+/comments/feed/ / 301
+/sitemap_index.xml /sitemap.xml 301
+/wp-sitemap.xml /sitemap.xml 301
+
+# Portada duplicada
+/index.html / 301
+/home/ / 301
